@@ -1,0 +1,43 @@
+/* Визуальная система OU. Все цвета — из брендбука. */
+:root {
+  --ivory: #f5efe5;
+  --cream: #e9ddca;
+  --sand: #d6c0a0;
+  --taupe: #a58b72;
+  --brown: #76513b;
+  --choc: #38251c;
+
+  --paper: #fbf7f0; /* поля ввода — светлее фона, но не белый */
+  --ink: var(--choc);
+  --ink-soft: var(--brown); /* вторичный текст: контраст 5.9:1 на ivory */
+  --line: rgba(56, 37, 28, 0.14);
+  --line-strong: rgba(56, 37, 28, 0.32);
+  --danger: #9a3a22;
+  --ok: #4f6b3a;
+
+  --serif: 'Cormorant Garamond', 'Times New Roman', serif;
+  --sans: 'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-base: 1rem;
+  --fs-lead: 1.1875rem;
+  --fs-h3: 1.5rem;
+  --fs-h2: clamp(2rem, 1.4rem + 2vw, 2.875rem);
+  --fs-h1: clamp(2.5rem, 1.6rem + 3.2vw, 4.25rem);
+  --fs-hero: clamp(3.25rem, 1.8rem + 5.6vw, 7rem);
+
+  --max: 1360px;
+  --gutter: clamp(20px, 4vw, 56px);
+  --header-h: 76px;
+  --radius: 2px;
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --t: 220ms var(--ease);
+}
+
+@media (max-width: 720px) {
+  :root {
+    --header-h: 64px;
+  }
+}
